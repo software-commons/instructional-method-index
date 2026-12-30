@@ -1,0 +1,189 @@
+[
+  {
+    "operation": "retention-data-present",
+    "case": "positive",
+    "inputs": {
+      "id": "premise",
+      "skill": "reconcile",
+      "test": "recall-v2",
+      "baseline": true,
+      "followup": true,
+      "paired": true,
+      "day": 14
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "retention-data-present",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "skill": "reconcile",
+      "test": "recall-v2",
+      "baseline": true,
+      "followup": false,
+      "paired": true,
+      "day": 14
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "retention-data-present",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "skill": "reconcile",
+      "test": "recall-v2",
+      "baseline": true,
+      "followup": true,
+      "paired": true,
+      "day": 7
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "retention-data-present",
+    "case": "conflict",
+    "inputs": {
+      "id": "conflict",
+      "skill": "reconcile",
+      "test": "recall-v2",
+      "baseline": true,
+      "followup": true,
+      "paired": true,
+      "day": 14
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": null
+    }
+  },
+  {
+    "operation": "retention-data-present",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "skill": "reconcile",
+      "test": "recall-v2",
+      "baseline": true,
+      "followup": true,
+      "paired": true,
+      "day": 6
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "retention-data-present",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "skill": "reconcile",
+      "test": "recall-v2",
+      "baseline": true,
+      "followup": true,
+      "paired": true,
+      "day": 21
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "retention-data-present",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "skill": "reconcile",
+      "test": "recall-v2",
+      "baseline": true,
+      "followup": true,
+      "paired": true,
+      "day": 22
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "retention-data-present",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "skill": "sort",
+      "test": "recall-v2",
+      "baseline": true,
+      "followup": true,
+      "paired": true,
+      "day": 14
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "retention-data-present",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "skill": "reconcile",
+      "test": "recall-v1",
+      "baseline": true,
+      "followup": true,
+      "paired": true,
+      "day": 14
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "retention-data-present",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "skill": "reconcile",
+      "test": "recall-v2",
+      "baseline": false,
+      "followup": true,
+      "paired": true,
+      "day": 14
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "retention-data-present",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "skill": "reconcile",
+      "test": "recall-v2",
+      "baseline": true,
+      "followup": true,
+      "paired": false,
+      "day": 14
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  }
+]

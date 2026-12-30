@@ -1,0 +1,111 @@
+{
+  "policy": "SCES-1.0",
+  "policy_sha256": "14da3f31f697ab828d4a4560f060dbe511861020db54bea7bc531e20ea0855ce",
+  "repository": "software-commons/instructional-method-index",
+  "mode": "index",
+  "predicates": {
+    "identity": {
+      "scope_dimensions": [
+        "procedure",
+        "skill",
+        "stage"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "reported",
+        "descriptive",
+        "derived"
+      ],
+      "targeted_review": true
+    },
+    "withdraw-hint": {
+      "scope_dimensions": [
+        "procedure",
+        "skill",
+        "stage",
+        "threshold",
+        "revision"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "reported",
+        "descriptive",
+        "derived"
+      ],
+      "targeted_review": true
+    },
+    "schedule-recall": {
+      "scope_dimensions": [
+        "procedure",
+        "skill",
+        "stage",
+        "first-day",
+        "last-day"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "reported",
+        "descriptive",
+        "derived"
+      ],
+      "targeted_review": true
+    },
+    "check-feedback": {
+      "scope_dimensions": [
+        "procedure",
+        "skill",
+        "stage",
+        "confirm",
+        "correct-error",
+        "max-delay"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "reported",
+        "descriptive",
+        "derived"
+      ],
+      "targeted_review": true
+    },
+    "repeat-changed-step": {
+      "scope_dimensions": [
+        "procedure",
+        "skill",
+        "stage",
+        "prior",
+        "current",
+        "changed-commands"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "reported",
+        "descriptive",
+        "derived"
+      ],
+      "targeted_review": true
+    },
+    "retention-data-present": {
+      "scope_dimensions": [
+        "procedure",
+        "skill",
+        "stage",
+        "test",
+        "earliest",
+        "latest"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "reported",
+        "descriptive",
+        "derived"
+      ],
+      "targeted_review": true
+    }
+  }
+}

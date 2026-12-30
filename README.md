@@ -2,7 +2,7 @@
 
 Compare ways to teach, retain and refresh software skills.
 
-**Planned.** This charter describes intended work. It provides no dataset, implementation, qualification or release.
+The [adoption proposal](ADOPTION.md) includes executable, synthetic examples for withdraw-hint, schedule-recall, check-feedback, repeat-changed-step, retention-data-present. The charter below describes intended coverage. Research, protected adoption, qualification and distribution remain open.
 
 ## Intended coverage
 

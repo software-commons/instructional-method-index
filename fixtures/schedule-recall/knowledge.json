@@ -1,0 +1,143 @@
+{
+  "contract": "software-commons/1.0",
+  "dataset": "instructional-method-index-fixture-schedule-recall",
+  "edition": "0.1.0",
+  "source": "ca7176acdafe86b36e9507166bf3d2b5fe7ef0032428dae6502f0fc527e3e12a",
+  "requires": [
+    "rule"
+  ],
+  "coverage": {
+    "scope": "Prompt a fresh retrieval inside the inclusive review window after practice. Exclude learners already assessed in this round.",
+    "limitations": [
+      "Synthetic assumptions only. No real subject or release."
+    ],
+    "exclusions": {
+      "certification": "No qualified evidence or peer releases."
+    }
+  },
+  "schema": {
+    "id": "instructional-method-index/schedule-recall",
+    "edition": "0.1.0",
+    "fields": {
+      "firstDay": "integer",
+      "lastDay": "integer"
+    }
+  },
+  "rules": {
+    "edition": "0.1.0",
+    "operations": {
+      "schedule-recall": {
+        "kind": "rule",
+        "explanation": "Prompt a fresh retrieval inside the inclusive review window after practice. Exclude learners already assessed in this round.",
+        "evidence": [
+          "fixture"
+        ],
+        "output": "boolean",
+        "inputs": {
+          "day": "integer",
+          "practiced": "boolean",
+          "assessed": "boolean"
+        },
+        "expression": {
+          "all": [
+            {
+              "input": "practiced"
+            },
+            {
+              "not": [
+                {
+                  "input": "assessed"
+                }
+              ]
+            },
+            {
+              "lte": [
+                {
+                  "field": "firstDay"
+                },
+                {
+                  "input": "day"
+                }
+              ]
+            },
+            {
+              "lte": [
+                {
+                  "input": "day"
+                },
+                {
+                  "field": "lastDay"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "evidence": {
+    "fixture": {
+      "revision": "1",
+      "locator": "synthetic/schedule-recall/fixture",
+      "status": "supported"
+    },
+    "premise": {
+      "revision": "1",
+      "locator": "synthetic/schedule-recall/premise",
+      "status": "supported"
+    },
+    "conflict": {
+      "revision": "1",
+      "locator": "synthetic/schedule-recall/conflict",
+      "status": "conflicting"
+    }
+  },
+  "records": [
+    {
+      "id": "premise",
+      "label": "premise",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "firstDay": {
+          "value": 2,
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "lastDay": {
+          "value": 7,
+          "evidence": [
+            "premise"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conflict",
+      "label": "conflict",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "firstDay": {
+          "value": 2,
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "lastDay": {
+          "value": 7,
+          "evidence": [
+            "conflict"
+          ]
+        }
+      }
+    }
+  ]
+}

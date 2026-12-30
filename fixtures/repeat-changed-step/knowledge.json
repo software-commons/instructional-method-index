@@ -1,0 +1,174 @@
+{
+  "contract": "software-commons/1.0",
+  "dataset": "instructional-method-index-fixture-repeat-changed-step",
+  "edition": "0.1.0",
+  "source": "4ed509b6e18d339a236147820332c1adbe6b1bdcae33da609617b7c008dcc2f5",
+  "requires": [
+    "rule"
+  ],
+  "coverage": {
+    "scope": "Select a completed step for rehearsal when its command changed across this specific upgrade and the operator has yet to rehearse it on the target revision.",
+    "limitations": [
+      "Synthetic assumptions only. No real subject or release."
+    ],
+    "exclusions": {
+      "certification": "No qualified evidence or peer releases."
+    }
+  },
+  "schema": {
+    "id": "instructional-method-index/repeat-changed-step",
+    "edition": "0.1.0",
+    "fields": {
+      "prior": "string",
+      "current": "string",
+      "changedCommands": "strings"
+    }
+  },
+  "rules": {
+    "edition": "0.1.0",
+    "operations": {
+      "repeat-changed-step": {
+        "kind": "rule",
+        "explanation": "Select a completed step for rehearsal when its command changed across this specific upgrade and the operator has yet to rehearse it on the target revision.",
+        "evidence": [
+          "fixture"
+        ],
+        "output": "boolean",
+        "inputs": {
+          "trained": "string",
+          "target": "string",
+          "command": "string",
+          "completed": "boolean",
+          "rehearsed": "boolean"
+        },
+        "expression": {
+          "all": [
+            {
+              "eq": [
+                {
+                  "input": "trained"
+                },
+                {
+                  "field": "prior"
+                }
+              ]
+            },
+            {
+              "eq": [
+                {
+                  "input": "target"
+                },
+                {
+                  "field": "current"
+                }
+              ]
+            },
+            {
+              "contains": [
+                {
+                  "field": "changedCommands"
+                },
+                {
+                  "input": "command"
+                }
+              ]
+            },
+            {
+              "input": "completed"
+            },
+            {
+              "not": [
+                {
+                  "input": "rehearsed"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "evidence": {
+    "fixture": {
+      "revision": "1",
+      "locator": "synthetic/repeat-changed-step/fixture",
+      "status": "supported"
+    },
+    "premise": {
+      "revision": "1",
+      "locator": "synthetic/repeat-changed-step/premise",
+      "status": "supported"
+    },
+    "conflict": {
+      "revision": "1",
+      "locator": "synthetic/repeat-changed-step/conflict",
+      "status": "conflicting"
+    }
+  },
+  "records": [
+    {
+      "id": "premise",
+      "label": "premise",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "prior": {
+          "value": "r3",
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "current": {
+          "value": "r4",
+          "evidence": [
+            "premise"
+          ]
+        },
+        "changedCommands": {
+          "value": [
+            "post",
+            "undo"
+          ],
+          "evidence": [
+            "fixture"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conflict",
+      "label": "conflict",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "prior": {
+          "value": "r3",
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "current": {
+          "value": "r4",
+          "evidence": [
+            "conflict"
+          ]
+        },
+        "changedCommands": {
+          "value": [
+            "post",
+            "undo"
+          ],
+          "evidence": [
+            "fixture"
+          ]
+        }
+      }
+    }
+  ]
+}

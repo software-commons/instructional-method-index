@@ -1,0 +1,136 @@
+{
+  "contract": "software-commons/1.0",
+  "dataset": "instructional-method-index-fixture-withdraw-hint",
+  "edition": "0.1.0",
+  "source": "af8d412eeb7acaea76e6db527a6b8b3c60f30b63751341c72a9829c16f162323",
+  "requires": [
+    "rule"
+  ],
+  "coverage": {
+    "scope": "End guided practice when consecutive correct attempts reach the threshold on the same tool revision after the demonstration.",
+    "limitations": [
+      "Synthetic assumptions only. No real subject or release."
+    ],
+    "exclusions": {
+      "certification": "No qualified evidence or peer releases."
+    }
+  },
+  "schema": {
+    "id": "instructional-method-index/withdraw-hint",
+    "edition": "0.1.0",
+    "fields": {
+      "threshold": "integer",
+      "revision": "string"
+    }
+  },
+  "rules": {
+    "edition": "0.1.0",
+    "operations": {
+      "withdraw-hint": {
+        "kind": "rule",
+        "explanation": "End guided practice when consecutive correct attempts reach the threshold on the same tool revision after the demonstration.",
+        "evidence": [
+          "fixture"
+        ],
+        "output": "boolean",
+        "inputs": {
+          "consecutive": "integer",
+          "revision": "string",
+          "shown": "boolean"
+        },
+        "expression": {
+          "all": [
+            {
+              "input": "shown"
+            },
+            {
+              "eq": [
+                {
+                  "field": "revision"
+                },
+                {
+                  "input": "revision"
+                }
+              ]
+            },
+            {
+              "lte": [
+                {
+                  "field": "threshold"
+                },
+                {
+                  "input": "consecutive"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "evidence": {
+    "fixture": {
+      "revision": "1",
+      "locator": "synthetic/withdraw-hint/fixture",
+      "status": "supported"
+    },
+    "premise": {
+      "revision": "1",
+      "locator": "synthetic/withdraw-hint/premise",
+      "status": "supported"
+    },
+    "conflict": {
+      "revision": "1",
+      "locator": "synthetic/withdraw-hint/conflict",
+      "status": "conflicting"
+    }
+  },
+  "records": [
+    {
+      "id": "premise",
+      "label": "premise",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "threshold": {
+          "value": 3,
+          "evidence": [
+            "premise"
+          ]
+        },
+        "revision": {
+          "value": "r2",
+          "evidence": [
+            "fixture"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conflict",
+      "label": "conflict",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "threshold": {
+          "value": 3,
+          "evidence": [
+            "conflict"
+          ]
+        },
+        "revision": {
+          "value": "r2",
+          "evidence": [
+            "fixture"
+          ]
+        }
+      }
+    }
+  ]
+}

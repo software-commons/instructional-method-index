@@ -1,0 +1,152 @@
+[
+  {
+    "operation": "check-feedback",
+    "case": "positive",
+    "inputs": {
+      "id": "premise",
+      "correct": false,
+      "feedback": "worked-correction",
+      "beforeRetry": true,
+      "delay": 4
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "check-feedback",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "correct": false,
+      "feedback": "affirm",
+      "beforeRetry": true,
+      "delay": 4
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "check-feedback",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "correct": false,
+      "feedback": "worked-correction",
+      "beforeRetry": true,
+      "delay": 15
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "check-feedback",
+    "case": "conflict",
+    "inputs": {
+      "id": "conflict",
+      "correct": false,
+      "feedback": "worked-correction",
+      "beforeRetry": true,
+      "delay": 4
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": null
+    }
+  },
+  {
+    "operation": "check-feedback",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "correct": false,
+      "feedback": "worked-correction",
+      "beforeRetry": true,
+      "delay": 16
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "check-feedback",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "correct": false,
+      "feedback": "worked-correction",
+      "beforeRetry": true,
+      "delay": -1
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "check-feedback",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "correct": false,
+      "feedback": "worked-correction",
+      "beforeRetry": true,
+      "delay": 0
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "check-feedback",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "correct": false,
+      "feedback": "worked-correction",
+      "beforeRetry": false,
+      "delay": 4
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "check-feedback",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "correct": true,
+      "feedback": "worked-correction",
+      "beforeRetry": true,
+      "delay": 4
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "check-feedback",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "correct": true,
+      "feedback": "affirm",
+      "beforeRetry": false,
+      "delay": 4
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  }
+]
