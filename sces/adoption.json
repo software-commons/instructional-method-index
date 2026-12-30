@@ -52,6 +52,60 @@
         "derived"
       ],
       "targeted_review": true
+    },
+    "check-feedback": {
+      "scope_dimensions": [
+        "procedure",
+        "skill",
+        "stage",
+        "confirm",
+        "correct-error",
+        "max-delay"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "reported",
+        "descriptive",
+        "derived"
+      ],
+      "targeted_review": true
+    },
+    "repeat-changed-step": {
+      "scope_dimensions": [
+        "procedure",
+        "skill",
+        "stage",
+        "prior",
+        "current",
+        "changed-commands"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "reported",
+        "descriptive",
+        "derived"
+      ],
+      "targeted_review": true
+    },
+    "retention-data-present": {
+      "scope_dimensions": [
+        "procedure",
+        "skill",
+        "stage",
+        "test",
+        "earliest",
+        "latest"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "reported",
+        "descriptive",
+        "derived"
+      ],
+      "targeted_review": true
     }
   }
 }

@@ -1,0 +1,146 @@
+[
+  {
+    "operation": "repeat-changed-step",
+    "case": "positive",
+    "inputs": {
+      "id": "premise",
+      "trained": "r3",
+      "target": "r4",
+      "command": "post",
+      "completed": true,
+      "rehearsed": false
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "repeat-changed-step",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "trained": "r3",
+      "target": "r4",
+      "command": "preview",
+      "completed": true,
+      "rehearsed": false
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "repeat-changed-step",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "trained": "r3",
+      "target": "r4",
+      "command": "undo",
+      "completed": true,
+      "rehearsed": false
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "repeat-changed-step",
+    "case": "conflict",
+    "inputs": {
+      "id": "conflict",
+      "trained": "r3",
+      "target": "r4",
+      "command": "post",
+      "completed": true,
+      "rehearsed": false
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": null
+    }
+  },
+  {
+    "operation": "repeat-changed-step",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "trained": "r3",
+      "target": "r4",
+      "command": "close",
+      "completed": true,
+      "rehearsed": false
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "repeat-changed-step",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "trained": "r3",
+      "target": "r4",
+      "command": "post",
+      "completed": false,
+      "rehearsed": false
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "repeat-changed-step",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "trained": "r2",
+      "target": "r4",
+      "command": "post",
+      "completed": true,
+      "rehearsed": false
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "repeat-changed-step",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "trained": "r3",
+      "target": "r5",
+      "command": "post",
+      "completed": true,
+      "rehearsed": false
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "repeat-changed-step",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "trained": "r3",
+      "target": "r4",
+      "command": "post",
+      "completed": true,
+      "rehearsed": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  }
+]

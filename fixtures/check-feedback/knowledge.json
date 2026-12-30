@@ -1,0 +1,192 @@
+{
+  "contract": "software-commons/1.0",
+  "dataset": "instructional-method-index-fixture-check-feedback",
+  "edition": "0.1.0",
+  "source": "0d1a4c320272f4e373ac3e61d423514ef134828dab574b26321908f1eb427f87",
+  "requires": [
+    "rule"
+  ],
+  "coverage": {
+    "scope": "A correct response receives confirmation. An incorrect one needs a correction before another attempt. Both have an inclusive delay limit in seconds.",
+    "limitations": [
+      "Synthetic assumptions only. No real subject or release."
+    ],
+    "exclusions": {
+      "certification": "No qualified evidence or peer releases."
+    }
+  },
+  "schema": {
+    "id": "instructional-method-index/check-feedback",
+    "edition": "0.1.0",
+    "fields": {
+      "confirm": "string",
+      "correctError": "string",
+      "maxDelay": "integer"
+    }
+  },
+  "rules": {
+    "edition": "0.1.0",
+    "operations": {
+      "check-feedback": {
+        "kind": "rule",
+        "explanation": "A correct response receives confirmation. An incorrect one needs a correction before another attempt. Both have an inclusive delay limit in seconds.",
+        "evidence": [
+          "fixture"
+        ],
+        "output": "boolean",
+        "inputs": {
+          "correct": "boolean",
+          "feedback": "string",
+          "beforeRetry": "boolean",
+          "delay": "integer"
+        },
+        "expression": {
+          "all": [
+            {
+              "lte": [
+                {
+                  "const": 0
+                },
+                {
+                  "input": "delay"
+                }
+              ]
+            },
+            {
+              "lte": [
+                {
+                  "input": "delay"
+                },
+                {
+                  "field": "maxDelay"
+                }
+              ]
+            },
+            {
+              "any": [
+                {
+                  "all": [
+                    {
+                      "input": "correct"
+                    },
+                    {
+                      "eq": [
+                        {
+                          "input": "feedback"
+                        },
+                        {
+                          "field": "confirm"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "all": [
+                    {
+                      "not": [
+                        {
+                          "input": "correct"
+                        }
+                      ]
+                    },
+                    {
+                      "input": "beforeRetry"
+                    },
+                    {
+                      "eq": [
+                        {
+                          "input": "feedback"
+                        },
+                        {
+                          "field": "correctError"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "evidence": {
+    "fixture": {
+      "revision": "1",
+      "locator": "synthetic/check-feedback/fixture",
+      "status": "supported"
+    },
+    "premise": {
+      "revision": "1",
+      "locator": "synthetic/check-feedback/premise",
+      "status": "supported"
+    },
+    "conflict": {
+      "revision": "1",
+      "locator": "synthetic/check-feedback/conflict",
+      "status": "conflicting"
+    }
+  },
+  "records": [
+    {
+      "id": "premise",
+      "label": "premise",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "confirm": {
+          "value": "affirm",
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "correctError": {
+          "value": "worked-correction",
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "maxDelay": {
+          "value": 15,
+          "evidence": [
+            "premise"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conflict",
+      "label": "conflict",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "confirm": {
+          "value": "affirm",
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "correctError": {
+          "value": "worked-correction",
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "maxDelay": {
+          "value": 15,
+          "evidence": [
+            "conflict"
+          ]
+        }
+      }
+    }
+  ]
+}

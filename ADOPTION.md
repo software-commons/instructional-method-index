@@ -19,6 +19,9 @@ Distinguish demonstration, guided rehearsal, independent recall and retraining. 
 
 - [withdraw-hint](fixtures/withdraw-hint/knowledge.json) — End guided practice when consecutive correct attempts reach the threshold on the same tool revision after the demonstration. The conflict case disputes `threshold`.
 - [schedule-recall](fixtures/schedule-recall/knowledge.json) — Prompt a fresh retrieval inside the inclusive review window after practice. Exclude learners already assessed in this round. The conflict case disputes `lastDay`.
+- [check-feedback](fixtures/check-feedback/knowledge.json) — A correct response receives confirmation. An incorrect one needs a correction before another attempt. Both have an inclusive delay limit in seconds. The conflict case disputes `maxDelay`.
+- [repeat-changed-step](fixtures/repeat-changed-step/knowledge.json) — Select a completed step for rehearsal when its command changed across this specific upgrade and the operator has yet to rehearse it on the target revision. The conflict case disputes `current`.
+- [retention-data-present](fixtures/retention-data-present/knowledge.json) — Check for paired observations on the required skill and test within the follow-up window in days. Attendance alone cannot establish retention or a learning gain. The conflict case disputes `latest`.
 
 The supported state models a premise inside a synthetic fixture only.
 Source is SHA-256 of the compact, sorted JSON array containing the records array

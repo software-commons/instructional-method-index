@@ -2,7 +2,7 @@
 
 Compare ways to teach, retain and refresh software skills.
 
-The [adoption proposal](ADOPTION.md) includes executable, synthetic examples for withdraw-hint, schedule-recall. The charter below describes intended coverage. Research, protected adoption, qualification and distribution remain open.
+The [adoption proposal](ADOPTION.md) includes executable, synthetic examples for withdraw-hint, schedule-recall, check-feedback, repeat-changed-step, retention-data-present. The charter below describes intended coverage. Research, protected adoption, qualification and distribution remain open.
 
 ## Intended coverage
 

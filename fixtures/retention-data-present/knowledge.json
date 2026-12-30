@@ -1,0 +1,191 @@
+{
+  "contract": "software-commons/1.0",
+  "dataset": "instructional-method-index-fixture-retention-data-present",
+  "edition": "0.1.0",
+  "source": "42ba6a1a179b15bd9e203148bd40bccb1aa2aba9b98c2607235a155ac49989cf",
+  "requires": [
+    "rule"
+  ],
+  "coverage": {
+    "scope": "Check for paired observations on the required skill and test within the follow-up window in days. Attendance alone cannot establish retention or a learning gain.",
+    "limitations": [
+      "Synthetic assumptions only. No real subject or release."
+    ],
+    "exclusions": {
+      "certification": "No qualified evidence or peer releases."
+    }
+  },
+  "schema": {
+    "id": "instructional-method-index/retention-data-present",
+    "edition": "0.1.0",
+    "fields": {
+      "skill": "string",
+      "test": "string",
+      "earliest": "integer",
+      "latest": "integer"
+    }
+  },
+  "rules": {
+    "edition": "0.1.0",
+    "operations": {
+      "retention-data-present": {
+        "kind": "rule",
+        "explanation": "Check for paired observations on the required skill and test within the follow-up window in days. Attendance alone cannot establish retention or a learning gain.",
+        "evidence": [
+          "fixture"
+        ],
+        "output": "boolean",
+        "inputs": {
+          "skill": "string",
+          "test": "string",
+          "baseline": "boolean",
+          "followup": "boolean",
+          "paired": "boolean",
+          "day": "integer"
+        },
+        "expression": {
+          "all": [
+            {
+              "eq": [
+                {
+                  "input": "skill"
+                },
+                {
+                  "field": "skill"
+                }
+              ]
+            },
+            {
+              "eq": [
+                {
+                  "input": "test"
+                },
+                {
+                  "field": "test"
+                }
+              ]
+            },
+            {
+              "input": "baseline"
+            },
+            {
+              "input": "followup"
+            },
+            {
+              "input": "paired"
+            },
+            {
+              "lte": [
+                {
+                  "field": "earliest"
+                },
+                {
+                  "input": "day"
+                }
+              ]
+            },
+            {
+              "lte": [
+                {
+                  "input": "day"
+                },
+                {
+                  "field": "latest"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "evidence": {
+    "fixture": {
+      "revision": "1",
+      "locator": "synthetic/retention-data-present/fixture",
+      "status": "supported"
+    },
+    "premise": {
+      "revision": "1",
+      "locator": "synthetic/retention-data-present/premise",
+      "status": "supported"
+    },
+    "conflict": {
+      "revision": "1",
+      "locator": "synthetic/retention-data-present/conflict",
+      "status": "conflicting"
+    }
+  },
+  "records": [
+    {
+      "id": "premise",
+      "label": "premise",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "skill": {
+          "value": "reconcile",
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "test": {
+          "value": "recall-v2",
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "earliest": {
+          "value": 7,
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "latest": {
+          "value": 21,
+          "evidence": [
+            "premise"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conflict",
+      "label": "conflict",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "skill": {
+          "value": "reconcile",
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "test": {
+          "value": "recall-v2",
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "earliest": {
+          "value": 7,
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "latest": {
+          "value": 21,
+          "evidence": [
+            "conflict"
+          ]
+        }
+      }
+    }
+  ]
+}
