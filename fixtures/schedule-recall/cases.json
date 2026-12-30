@@ -1,0 +1,58 @@
+[
+  {
+    "operation": "schedule-recall",
+    "case": "positive",
+    "inputs": {
+      "id": "premise",
+      "day": 4,
+      "practiced": true,
+      "assessed": false
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "schedule-recall",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "day": 4,
+      "practiced": true,
+      "assessed": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "schedule-recall",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "day": 7,
+      "practiced": true,
+      "assessed": false
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "schedule-recall",
+    "case": "conflict",
+    "inputs": {
+      "id": "conflict",
+      "day": 4,
+      "practiced": true,
+      "assessed": false
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": null
+    }
+  }
+]

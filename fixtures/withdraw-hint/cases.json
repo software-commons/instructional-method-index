@@ -1,0 +1,58 @@
+[
+  {
+    "operation": "withdraw-hint",
+    "case": "positive",
+    "inputs": {
+      "id": "premise",
+      "consecutive": 4,
+      "revision": "r2",
+      "shown": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "withdraw-hint",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "consecutive": 2,
+      "revision": "r2",
+      "shown": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "withdraw-hint",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "consecutive": 3,
+      "revision": "r2",
+      "shown": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "withdraw-hint",
+    "case": "conflict",
+    "inputs": {
+      "id": "conflict",
+      "consecutive": 4,
+      "revision": "r2",
+      "shown": true
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": null
+    }
+  }
+]
