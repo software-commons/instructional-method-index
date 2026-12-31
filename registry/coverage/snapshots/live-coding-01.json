@@ -1,0 +1,129 @@
+{
+  "study_base": "1837c41d1a6dcd92ac15e9f2e9af8104d10ab6b6",
+  "predecessor": null,
+  "frames": [
+    {
+      "task": "live-coding-01",
+      "cutoff": "2026-12-31T06:33:55Z",
+      "population": "Four live coding questions about The Carpentries Instructor Training v2023.02.06",
+      "method": "Directed inspection of a release, instructor episodes, history and corrections. Separate independent review after discovery.",
+      "planned": [
+        "2c171a0d7bd04724a932492ba647f890",
+        "4ef6e01b80f74e14b39cbc6ced730325",
+        "ac4976b259954981988ae0b7bd50190c",
+        "cd93a20bd99c494389909e75ad60d697"
+      ],
+      "depth": "Four questions examined. Three documented descriptions with two readings each. Unaided repetition lacks direct support in the examined procedure.",
+      "open": 4,
+      "examined": 4,
+      "unresolved": [
+        "cd93a20bd99c494389909e75ad60d697"
+      ],
+      "documented_revisions": 3,
+      "admitted": 0,
+      "qualified": 0,
+      "outside": [
+        "Other editions",
+        "Actual classes",
+        "Retention or learning effects",
+        "Synthetic practice exercise"
+      ]
+    }
+  ],
+  "reconciliation": "A subject uses candidate- followed by the open question ID. Keep the instructor and learner separate. Distinguish demonstration, guided practice and troubleshooting from independent repetition.",
+  "comparability": "The three episodes belong to a single curriculum. Instructor guidance supplies no observation of learner performance or causal effect.",
+  "evidence": [
+    {
+      "path": "registry/candidates/2c171a0d7bd04724a932492ba647f890.json",
+      "sha256": "890555579016f28cb9afba40367d23084360b45ed4366517919d2757535ce14e"
+    },
+    {
+      "path": "registry/candidates/4ef6e01b80f74e14b39cbc6ced730325.json",
+      "sha256": "b333009736db69d18e9b11087a38a7a39c6c234a37c68db3d5a4439a0c1177e3"
+    },
+    {
+      "path": "registry/candidates/ac4976b259954981988ae0b7bd50190c.json",
+      "sha256": "361cfd3731ab4780156abc3ab48bf2b8938736c7dbab3afd3d1fcae6640854f9"
+    },
+    {
+      "path": "registry/candidates/cd93a20bd99c494389909e75ad60d697.json",
+      "sha256": "14b4f3b2955b8fc13fd6f0b2e81552d7118e38347d5d21a790e38c61a90bcce2"
+    },
+    {
+      "path": "sces/artifacts/live-coding-01/research.jsonl",
+      "sha256": "a013da9294a34fee431b0a0324446b8498f6b5756be4c82a2b6bb50c17d87883"
+    },
+    {
+      "path": "sces/artifacts/live-coding-01/review.jsonl",
+      "sha256": "ef80cfe5c01c7dc77935558281a5b672bd5a17cd54e4fabe7ceae7be0762c997"
+    },
+    {
+      "path": "sces/records/claim/live-2023-demo--1.json",
+      "sha256": "70cc859fe4ebd2c09e9848077407ad0045f5e48809abfed7559093c7f7b82e2d"
+    },
+    {
+      "path": "sces/records/claim/live-2023-error--1.json",
+      "sha256": "d952146a9063b75c01c47a37ab973e28c8a0e4b6ee57eb2adbcb876be7ad570e"
+    },
+    {
+      "path": "sces/records/claim/live-2023-practice--1.json",
+      "sha256": "a5cbd96b328cef44967b672292072a2a81667481752f045d68fd4823c3df39e2"
+    },
+    {
+      "path": "sces/records/dependency/live-2023-demo-live--1.json",
+      "sha256": "95837b8f01ef57acaab3a163c43bf35c8319e9b6ef8b90f2f743e72eaa34e0d3"
+    },
+    {
+      "path": "sces/records/dependency/live-2023-error-live--1.json",
+      "sha256": "c17ad553e75c7112209e2ea14a5151c4194213461d59f3daf7eb571d19c41a59"
+    },
+    {
+      "path": "sces/records/dependency/live-2023-error-motivation--1.json",
+      "sha256": "19c2928d5efee4d8ed267c80c72b72fbe142e913235a923befd82fb912966d03"
+    },
+    {
+      "path": "sces/records/dependency/live-2023-practice-live--1.json",
+      "sha256": "c68f989266daac5306557a8cd165615ace92f6d664c7eb8ac92f4c96f0a4043a"
+    },
+    {
+      "path": "sces/records/dependency/live-2023-practice-management--1.json",
+      "sha256": "b2e860e343638d6ef513127e6d4897e8e0a45da872f4b5c82597212f422e8764"
+    },
+    {
+      "path": "sces/records/source/carpentries-live-2023--1.json",
+      "sha256": "b66d84b0df04abc1238424bb2cde065000c199719fd74ee0d59030ac4dffdddc"
+    },
+    {
+      "path": "sces/records/source/carpentries-management-2023--1.json",
+      "sha256": "3fdb27e762b1ddd32247e055da4af5df55af888a399dd97a5a3185995e109db7"
+    },
+    {
+      "path": "sces/records/source/carpentries-motivation-2023--1.json",
+      "sha256": "17d43d26dbb3f0da27c8624a78c86955871274cc99cfd5a320230d7e98e4d6a6"
+    },
+    {
+      "path": "sces/records/verification/live-2023-demo-research--1.json",
+      "sha256": "76f69b3e69ee3446d40f1fe79f907a7eb8f251469933809bd7201f2147164cfb"
+    },
+    {
+      "path": "sces/records/verification/live-2023-demo-review--1.json",
+      "sha256": "de4e3ea0a4eff7f47f92b4955491831c7ee55c97a680aeebdedb8959181473ca"
+    },
+    {
+      "path": "sces/records/verification/live-2023-error-research--1.json",
+      "sha256": "11c2ee09b3463f1355e17e9754889cf8694b9b17f7b047a1ce4c918b4dabe023"
+    },
+    {
+      "path": "sces/records/verification/live-2023-error-review--1.json",
+      "sha256": "8886ab909460b7fafc438f19aee6835ac21fa6794d65827ead2290ef3db94e87"
+    },
+    {
+      "path": "sces/records/verification/live-2023-practice-research--1.json",
+      "sha256": "360402b8dba8cb0f497291382cca5d8dbed0610a967d3ad0f1397249ff65b901"
+    },
+    {
+      "path": "sces/records/verification/live-2023-practice-review--1.json",
+      "sha256": "d83fe299dd630c30a0343d28618876545d729b0a7ec66a9f2f3ed339772d48b5"
+    }
+  ]
+}

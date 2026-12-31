@@ -1,0 +1,10 @@
+{
+  "id": "ac4976b259954981988ae0b7bd50190c",
+  "task": "live-coding-01",
+  "origin": "Directed inquiry into teaching programming by live coding. Registered before source discovery.",
+  "recorded_at": "2026-12-31T06:30:58Z",
+  "target": "Error handling",
+  "role": "candidate",
+  "state": "open",
+  "reason": "When a mistake appears during live coding, who diagnoses it and what guidance is given?"
+}

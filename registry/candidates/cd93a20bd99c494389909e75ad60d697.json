@@ -1,0 +1,10 @@
+{
+  "id": "cd93a20bd99c494389909e75ad60d697",
+  "task": "live-coding-01",
+  "origin": "Directed inquiry into teaching programming by live coding. Registered before source discovery.",
+  "recorded_at": "2026-12-31T06:30:58Z",
+  "target": "Unaided repetition",
+  "role": "candidate",
+  "state": "open",
+  "reason": "Does the procedure ask a learner to correct a recurring error after prompts are withdrawn?"
+}

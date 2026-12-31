@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Print a little planet · Instructional Method Index</title>
+  <link rel="stylesheet" href="practice.css">
+  <script defer src="model.js"></script>
+  <script defer src="practice.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap split">
+      <div class="brand">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true">
+          <path d="M20 2 38 11 20 20 2 11Z"/>
+          <path d="M2 16 20 25 38 16V22L20 31 2 22Z" fill="#ff764e"/>
+          <path d="M2 25 20 34 38 25V29L20 38 2 29Z"/>
+        </svg>
+        <div>Software Commons<span>Instructional Method Index</span></div>
+      </div>
+      <button type="button" id="reset">
+        <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M3 3v6h6M3 9a7 7 0 1 1 1.7 5.8" fill="none" stroke="currentColor" stroke-width="2"/>
+        </svg>
+        Reset
+      </button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="intro">
+      <h1>Print a little <em>planet.</em></h1>
+      <p>Try three commands in Orbit Press, a fictional poster editor.</p>
+    </div>
+    <noscript>Enable JavaScript to try this offline exercise.</noscript>
+
+    <ol id="steps" aria-label="Lesson stages">
+      <li aria-current="step">Demo</li>
+      <li>Guided</li>
+      <li>Solo</li>
+      <li>Update</li>
+    </ol>
+
+    <div class="bench">
+      <figure>
+        <div class="split label">
+          <span>Orbit Press <span id="version">v1</span></span>
+          <span id="count">3 / 3 layers</span>
+        </div>
+        <svg id="poster" viewBox="0 0 520 360" role="img" aria-labelledby="description">
+          <title id="description">A planet, a ring and stars above rolling hills.</title>
+          <defs>
+            <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse">
+              <circle cx="2" cy="2" r="1.35" fill="#76225c"/>
+            </pattern>
+            <clipPath id="disc"><circle cx="260" cy="158" r="104"/></clipPath>
+            <path id="star" d="M0-15Q1-1 13 0 1 1 0 15-1 1-13 0-1-1 0-15Z"/>
+          </defs>
+          <rect width="520" height="360" fill="#232358"/>
+          <g fill="none" stroke="#505188" stroke-width="1.4">
+            <circle cx="260" cy="158" r="136"/>
+            <circle cx="260" cy="158" r="146" stroke-dasharray="2 6"/>
+            <path d="M12 27V12H27M493 12h15v15M12 333v15h15M493 348h15v-15" stroke="#c9d1ff"/>
+          </g>
+          <g data-layer="stars" fill="#fff3ce">
+            <use href="#star" x="69" y="76"/>
+            <use href="#star" x="449" y="196"/>
+            <use href="#star" transform="translate(376 43) scale(.68)"/>
+            <use href="#star" transform="translate(117 153) scale(.55)"/>
+            <use href="#star" transform="translate(192 277) scale(.65)"/>
+            <use href="#star" transform="translate(405 242) scale(.6)"/>
+            <circle cx="463" cy="46" r="3.5"/><circle cx="418" cy="65" r="1.7"/>
+            <circle cx="54" cy="183" r="2.8"/><circle cx="40" cy="143" r="1.8"/>
+            <circle cx="142" cy="36" r="2.8"/><circle cx="113" cy="99" r="1.6"/>
+            <circle cx="391" cy="186" r="2.8"/><circle cx="485" cy="145" r="1.6"/>
+            <circle cx="467" cy="247" r="2.2"/><circle cx="170" cy="246" r="1.8"/>
+            <circle cx="339" cy="260" r="1.8"/><circle cx="91" cy="264" r="2.2"/>
+          </g>
+          <g data-layer="ring" transform="rotate(-19 260 158)" fill="none">
+            <path d="M60 158a200 42 0 0 1 400 0" stroke="#f9c76c" stroke-width="14"/>
+            <path d="M43 158a217 53 0 0 1 434 0" stroke="#ffedbb" stroke-width="2"/>
+          </g>
+          <g data-layer="planet" clip-path="url(#disc)">
+            <rect x="155" y="53" width="210" height="210" fill="#ff7959"/>
+            <g transform="rotate(-19 260 158)">
+              <path d="M135 109Q213 131 385 78V20H135Z" fill="#ffb17a"/>
+              <path d="M145 128Q260 159 396 110V118Q248 173 145 137Z" fill="#fd9a63"/>
+              <path d="M142 145Q241 183 382 136V256H142Z" fill="#f35050"/>
+              <path d="M142 167Q260 209 382 155V281H142Z" fill="url(#dots)" opacity=".55"/>
+              <path d="M142 210Q275 232 382 210V280H142Z" fill="#d53851"/>
+              <path d="M135 211Q250 241 385 210" fill="none" stroke="#ff765f" stroke-width="4"/>
+            </g>
+            <path d="M178 119Q196 82 238 72" stroke="#ffdb9d" stroke-width="7" fill="none" stroke-linecap="round"/>
+          </g>
+          <g data-layer="ring" transform="rotate(-19 260 158)" fill="none">
+            <path d="M60 158a200 42 0 0 0 400 0" stroke="#ffdf8d" stroke-width="14"/>
+            <path d="M43 158a217 53 0 0 0 434 0" stroke="#ffedbb" stroke-width="2"/>
+            <circle cx="88" cy="190" r="7" fill="#fff5c6"/>
+          </g>
+          <path d="M0 257Q91 263 206 331L0 360Z" fill="#7f74c3"/>
+          <path d="M520 243Q430 267 329 311T0 312V360H520Z" fill="#48a8a1"/>
+          <path d="M520 281Q477 268 321 323T0 320V360H520Z" fill="#76d9bb"/>
+          <path d="M0 290Q116 275 255 339T520 311V360H0Z" fill="#51428d"/>
+          <path d="M0 313Q96 289 252 359M0 323Q85 299 213 359M0 333Q64 310 172 359"
+                fill="none" stroke="#8374cb" stroke-width="2"/>
+        </svg>
+        <figcaption id="caption">The finished print</figcaption>
+      </figure>
+      <section id="panel" aria-labelledby="title">
+        <div id="prompt" tabindex="-1" role="group" aria-labelledby="stage title"
+             aria-describedby="message tip">
+          <p class="label" id="stage"></p>
+          <h2 id="title"></h2>
+          <p id="message"></p>
+          <ol id="mapping" hidden></ol>
+          <p id="tip"></p>
+        </div>
+        <div id="actions"></div>
+      </section>
+    </div>
+
+    <details>
+      <summary>How does the lesson change?</summary>
+      <ol>
+        <li>Study the finished print, then repair one missing layer at a time.
+          Three correct choices in a row turn off the hints. A miss resets the count.</li>
+        <li>After the hints disappear, the demo’s mistake returns. Read the correction,
+          retry that layer and build a new print without hints.</li>
+        <li>Switch versions and rehearse only the layer whose command changed.</li>
+      </ol>
+      <p>Use Tab or Shift+Tab to move and Enter or Space to choose.
+        Reset starts the demonstration again.</p>
+    </details>
+  </main>
+  <footer class="wrap">
+    <strong>Synthetic, unqualified exercise.</strong> The page keeps this print in memory only.
+    No scores or personal details are saved.
+  </footer>
+</body>
+</html>
